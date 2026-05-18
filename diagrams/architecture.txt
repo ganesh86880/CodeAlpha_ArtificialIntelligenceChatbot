@@ -1,0 +1,13 @@
+User
+  |
+  v
+Chatbot GUI (Java Swing)
+  |
+  v
+Chatbot Logic
+  |
+  v
+FAQ Data
+  |
+  v
+Bot Response

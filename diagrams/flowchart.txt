@@ -1,0 +1,17 @@
+START
+   |
+User Enters Message
+   |
+Chatbot Receives Input
+   |
+Check FAQ Keywords
+   |
+Keyword Found?
+   |         \
+ YES         NO
+   |           |
+Show Answer   Default Message
+   |
+Display Response
+   |
+END

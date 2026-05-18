@@ -1,0 +1,63 @@
+=============================
+       TECH STACK USED
+=============================
+
+1. Programming Language
+------------------------
+Java
+
+Reason:
+Used for chatbot logic and GUI development.
+
+
+2. GUI Framework
+------------------------
+Java Swing
+
+Reason:
+Used to create the chatbot user interface.
+
+
+3. Data Structure
+------------------------
+HashMap
+
+Reason:
+Used to store chatbot questions
+and predefined responses.
+
+
+4. Programming Concepts
+------------------------
+Object-Oriented Programming (OOP)
+
+Reason:
+Used for creating modular classes
+like Main, ChatbotGUI,
+ChatbotLogic, and FAQData.
+
+
+5. NLP Technique
+------------------------
+Keyword Matching
+
+Reason:
+Used to identify user input
+and provide suitable responses.
+
+
+6. Development Environment
+------------------------
+Visual Studio Code (VS Code)
+
+Reason:
+Used to write, edit, and run code.
+
+
+7. Version Control
+------------------------
+Git & GitHub
+
+Reason:
+Used for project management
+and code hosting.

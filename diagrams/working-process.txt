@@ -1,0 +1,15 @@
+1. User enters text.
+
+2. GUI receives message.
+
+3. Chatbot logic processes input.
+
+4. Input converted to lowercase.
+
+5. Keyword matching occurs.
+
+6. FAQ data searched.
+
+7. Bot response generated.
+
+8. Response displayed.
